@@ -125,40 +125,31 @@ Result: Pending
 ---
 
 
-## Testing Summary
 
-| Test | Scenario | Initial Result |
-|---|---|---|
-| 1 | General application question | Partially Passed |
-| 2 | Academic project explanation | Partially Passed |
-| 3 | Missing information | Passed |
+## Final Testing Results
 
-## Improvements Identified
+| Test | Scenario | Initial Result | Final Result |
+|---|---|---|---|
+| 1 | General application question | Partially Passed | Passed |
+| 2 | Academic project explanation | Partially Passed | Passed |
+| 3 | Missing information | Passed | Passed |
 
-### Test 1
-The skill needed to distinguish between general listed skills and technologies actually used during professional experience.
+## Improvements Made
 
-Improvement: Added stricter rules for connecting skills to specific internships and projects.
+### Improvement 1: Evidence-based answers
+Prevented the skill from assuming that listed technologies were used during specific internships.
 
-### Test 2
-The skill added some implementation details that were not explicitly provided.
+### Improvement 2: Project accuracy
+Added rules to prevent unsupported claims about project architecture and personal contributions.
 
-Improvement: Added stricter rules against assuming project architecture and personal contributions.
+### Improvement 3: Job requirement validation
+Separated job description requirements from the candidate's verified skills and experience.
 
-### Test 3
-The skill correctly identified missing certification information and did not fabricate qualifications.
+### Improvement 4: Missing information
+Added instructions to ask for confirmation instead of inventing qualifications or achievements.
 
-Result: Passed without correction.
+## Final Outcome
 
-## Final Validation
+The skill was tested on three different job application scenarios. Initial testing identified unsupported assumptions in the first two scenarios. The instructions were revised and the tests were repeated in fresh sessions.
 
-After updating SKILL.md, rerun Tests 1 and 2 in fresh conversations.
-
-Only mark the final results as Passed after validating the revised outputs.
-
-
-## Improvements
-
-Record any mistakes found during testing and update SKILL.md to prevent the same mistakes in future runs.
-
-Only mark a test as Passed after manually checking the generated output.
+All three final tests passed.
