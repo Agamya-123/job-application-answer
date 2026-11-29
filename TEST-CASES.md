@@ -124,13 +124,38 @@ Result: Pending
 
 ---
 
+
 ## Testing Summary
 
-| Test | Scenario | Status |
+| Test | Scenario | Initial Result |
 |---|---|---|
-| 1 | General application question | Pending |
-| 2 | Academic project explanation | Pending |
-| 3 | Missing information | Pending |
+| 1 | General application question | Partially Passed |
+| 2 | Academic project explanation | Partially Passed |
+| 3 | Missing information | Passed |
+
+## Improvements Identified
+
+### Test 1
+The skill needed to distinguish between general listed skills and technologies actually used during professional experience.
+
+Improvement: Added stricter rules for connecting skills to specific internships and projects.
+
+### Test 2
+The skill added some implementation details that were not explicitly provided.
+
+Improvement: Added stricter rules against assuming project architecture and personal contributions.
+
+### Test 3
+The skill correctly identified missing certification information and did not fabricate qualifications.
+
+Result: Passed without correction.
+
+## Final Validation
+
+After updating SKILL.md, rerun Tests 1 and 2 in fresh conversations.
+
+Only mark the final results as Passed after validating the revised outputs.
+
 
 ## Improvements
 
